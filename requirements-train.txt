@@ -1,0 +1,6 @@
+# Install for training the AI model: pip install -r requirements-train.txt
+-r requirements.txt
+transformers
+torch
+datasets
+accelerate

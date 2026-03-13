@@ -1,0 +1,52 @@
+[
+  {
+    "input": "Artificial intelligence is transforming how we work and live. Machine learning enables computers to learn from data. Deep learning uses neural networks with many layers. These technologies power voice assistants, recommendations, and self-driving cars. The future will see more AI in healthcare and education.",
+    "outline": [
+      {"slide": 1, "title": "What is AI?", "points": ["Artificial intelligence is transforming how we work and live."]},
+      {"slide": 2, "title": "Machine Learning", "points": ["Machine learning enables computers to learn from data."]},
+      {"slide": 3, "title": "Deep Learning", "points": ["Deep learning uses neural networks with many layers."]},
+      {"slide": 4, "title": "Applications", "points": ["Voice assistants, recommendations, and self-driving cars."]},
+      {"slide": 5, "title": "Future of AI", "points": ["More AI in healthcare and education."]}
+    ]
+  },
+  {
+    "input": "Climate change affects our planet in many ways. Rising temperatures cause ice to melt. Sea levels are increasing. Extreme weather events are more common. We can help by using renewable energy and reducing waste.",
+    "outline": [
+      {"slide": 1, "title": "Climate Change Impact", "points": ["Climate change affects our planet in many ways."]},
+      {"slide": 2, "title": "Melting Ice", "points": ["Rising temperatures cause ice to melt."]},
+      {"slide": 3, "title": "Sea Level Rise", "points": ["Sea levels are increasing."]},
+      {"slide": 4, "title": "Extreme Weather", "points": ["Extreme weather events are more common."]},
+      {"slide": 5, "title": "What We Can Do", "points": ["Use renewable energy and reduce waste."]}
+    ]
+  },
+  {
+    "input": "Good presentation skills are important for success. Start with a clear introduction. Use simple slides with few words. Practice your delivery. End with a strong conclusion and time for questions.",
+    "outline": [
+      {"slide": 1, "title": "Why Presentation Skills Matter", "points": ["Good presentation skills are important for success."]},
+      {"slide": 2, "title": "Clear Introduction", "points": ["Start with a clear introduction."]},
+      {"slide": 3, "title": "Simple Slides", "points": ["Use simple slides with few words."]},
+      {"slide": 4, "title": "Practice", "points": ["Practice your delivery."]},
+      {"slide": 5, "title": "Strong Finish", "points": ["End with a strong conclusion and time for questions."]}
+    ]
+  },
+  {
+    "input": "The internet has changed how we communicate. Email replaced letters. Social media connects people worldwide. Video calls make remote work possible. We must use technology responsibly.",
+    "outline": [
+      {"slide": 1, "title": "Communication Revolution", "points": ["The internet has changed how we communicate."]},
+      {"slide": 2, "title": "Email", "points": ["Email replaced letters."]},
+      {"slide": 3, "title": "Social Media", "points": ["Social media connects people worldwide."]},
+      {"slide": 4, "title": "Remote Work", "points": ["Video calls make remote work possible."]},
+      {"slide": 5, "title": "Responsible Use", "points": ["We must use technology responsibly."]}
+    ]
+  },
+  {
+    "input": "Healthy habits improve your life. Exercise keeps your body strong. Sleep helps your brain recover. A balanced diet gives you energy. Small changes can make a big difference over time.",
+    "outline": [
+      {"slide": 1, "title": "Benefits of Healthy Habits", "points": ["Healthy habits improve your life."]},
+      {"slide": 2, "title": "Exercise", "points": ["Exercise keeps your body strong."]},
+      {"slide": 3, "title": "Sleep", "points": ["Sleep helps your brain recover."]},
+      {"slide": 4, "title": "Diet", "points": ["A balanced diet gives you energy."]},
+      {"slide": 5, "title": "Start Small", "points": ["Small changes can make a big difference over time."]}
+    ]
+  }
+]
